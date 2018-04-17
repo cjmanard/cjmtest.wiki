@@ -12,6 +12,9 @@
   <details>
     <summary><small>nested</small> stuff</summary><p>
 
+  </p></details>
+</p></details>
+
 * [Slide 2](slide-2)
 
 
