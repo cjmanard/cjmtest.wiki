@@ -1,4 +1,4 @@
-* [Home](home)
+[Home](home)
 
 <details>
   <summary>stuff with *mark* **down**</summary>
