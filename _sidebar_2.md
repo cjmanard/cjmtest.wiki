@@ -6,7 +6,6 @@
 
 * [Slide One](slide-1)
 
-
   <details>
     <summary><small>nested</small> stuff</summary><p>
 <!-- alternative placement of p shown above -->
