@@ -1,7 +1,7 @@
 [Home](home)
-Section One - Your Business
-[Slide 1](slide-1)
-[Slide 2](slide-2)
+* Section One - Your Business
+* [Slide 1](slide-1)
+* [Slide 2](slide-2)
 
 
 <details>
