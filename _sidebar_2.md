@@ -32,8 +32,7 @@
 [Slide Two](slide-2)
 
   <p>
-
- <details>
+ 
     <summary>Popups</summary><p>
 <!-- alternative placement of p shown above -->
 
