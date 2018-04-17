@@ -9,9 +9,6 @@
 
  <details>
 
-***
-
-
     <summary>Popups</summary>
 
    <p>
