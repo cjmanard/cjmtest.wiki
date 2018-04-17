@@ -6,10 +6,10 @@
 
 
 <details>
-  <summary>Section One</summary>
+  <summary>Popups</summary>
   <p>
 
-[Slide 1](slide-1)
+[Popup 1](popup-1)
 
   <details>
     <summary><small>nested</small> stuff</summary><p>
