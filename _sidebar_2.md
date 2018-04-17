@@ -11,8 +11,8 @@
     <summary><small>nested</small> stuff</summary><p>
 <!-- alternative placement of p shown above -->
 
-* list
-* with
+* [Popup 1](popup-1)
+* [Popup 2](popup-2)
 
  1. nested
  1. items
