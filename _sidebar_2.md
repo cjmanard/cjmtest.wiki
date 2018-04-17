@@ -1,9 +1,10 @@
 * [Home](home)
 
+<details>
 **Section One - Your Business**
 * [Slide 1](slide-1)
 
-<details>
+
   <summary>Popups</summary>
   <p>
 
