@@ -1,13 +1,10 @@
 * [Home](home)
 
 <details>
-  <summary>Slide One[slide one](slide-1)</summary>
+  <summary>Slide One</summary>
   <p>
 <!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
-##*formatted* **heading** with [a](link)
-```java
-code block
-```
+* [slide one](slide-1)
 
   <details>
     <summary><small>nested</small> stuff</summary><p>
