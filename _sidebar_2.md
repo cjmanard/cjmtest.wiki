@@ -12,7 +12,7 @@
     <summary><small>nested</small> stuff</summary><p>
 <!-- alternative placement of p shown above -->
 
-<p>
+   <p>
 * list
 * with
 
