@@ -1,9 +1,11 @@
 [Home](home)
 
 <details>
-  <summary>Slide One</summary>
+  <summary>Slide One
 
 [Slide One](slide-1)
+
+</summary>
 
   <p>
 
