@@ -8,7 +8,9 @@
   <p>
 
  <details>
-    <summary>Popups</summary>***<p>
+    <summary>Popups</summary>
+***
+   <p>
 <!-- alternative placement of p shown above -->
 
 * [Popup 1](popup-1)
