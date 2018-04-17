@@ -3,7 +3,7 @@
   <summary>Section One</summary>
   <p>
 
-[Slide 1](slide 1)
+[Slide 1](slide-1)
 
   <details>
     <summary><small>nested</small> stuff</summary><p>
