@@ -11,6 +11,8 @@
     <summary>Popups</summary><p>
 <!-- alternative placement of p shown above -->
 
+***
+
 * [Popup 1](popup-1)
 * [Popup 2](popup-2)
 
