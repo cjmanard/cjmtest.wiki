@@ -2,11 +2,8 @@
 <details>
   <summary>Section One</summary>
   <p>
-<!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
-##*formatted* **heading** with [a](link)
-```java
-code block
-```
+
+[Slide 1](slide 1)
 
   <details>
     <summary><small>nested</small> stuff</summary><p>
