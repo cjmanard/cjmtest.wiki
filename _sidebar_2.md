@@ -14,7 +14,7 @@
 * [Popup 1](popup-1)
 * [Popup 2](popup-2)
     ```java
-    [popup 1](popup 1)
+[popup 1](popup 1)
     ```
 
   </p></details>
