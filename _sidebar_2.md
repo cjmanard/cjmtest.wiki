@@ -4,9 +4,7 @@
   <summary>Slide One</summary>
   <p>
 
-* [Slide One](slide-1)
-
-  <details>
+ <details>
     <summary><small>nested</small> stuff</summary><p>
 <!-- alternative placement of p shown above -->
 
